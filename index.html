@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elevate Dev Studios</title>
+<!-- Favicon -->
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --blue:#0b6ed6; /* main brand blue */
+      --blue-dark:#095bb3;
+      --muted:#6b7280;
+      --bg:#f7fbff;
+      --radius:14px;
+      --max-width:1100px;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg) 0%, #eef6ff 100%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* Container */
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:36px}
+
+    /* NAV */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand img{height:56px;width:auto;object-fit:contain}
+    .brand h1{font-size:20px;margin:0;font-weight:600;color:var(--blue)}
+
+    nav ul{display:flex;gap:18px;align-items:center;list-style:none;margin:0;padding:0}
+    nav a{color:#06304a;text-decoration:none;font-weight:600}
+    .cta{background:var(--blue);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .mobile-toggle{display:none}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;margin-top:36px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.7));border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(8,44,80,0.08)}
+    .hero h2{font-size:40px;margin:0 0 12px 0;color:var(--blue)}
+    .hero p{color:var(--muted);margin:0 0 20px 0}
+    .buttons{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--blue);color:white}
+    .btn-ghost{background:transparent;border:1px solid rgba(11,110,214,0.12);color:var(--blue)}
+
+    /* Small info boxes */
+    .kpis{display:flex;gap:12px;margin-top:18px}
+    .kpi{background:rgba(11,110,214,0.06);padding:12px;border-radius:12px;flex:1;text-align:center}
+    .kpi h3{margin:0;color:var(--blue)}
+    .kpi p{margin:6px 0 0 0;color:var(--muted);font-size:14px}
+
+    /* Projects */
+    section.projects{margin-top:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:white;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(8,44,80,0.06)}
+    .card .thumb{height:120px;border-radius:8px;background:linear-gradient(135deg,var(--blue) 0%,var(--blue-dark) 100%);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    .card h4{margin:12px 0 6px 0}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Booking */
+    .booking{margin-top:40px}
+    .booking .frame-wrap{background:white;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(8,44,80,0.08)}
+    .booking-legend{display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+
+    footer{margin-top:48px;padding:28px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media(max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      nav ul{display:none}
+      .mobile-toggle{display:block}
+    }
+
+    @media(max-width:520px){
+      .wrap{padding:18px}
+      .hero h2{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <!-- Replace the src below with your uploaded logo file path if different -->
+        <img src="logo.jpg" alt="Elevate Dev Studios logo" />
+        <h1>Elevate Dev Studios</h1>
+      </div>
+
+      <nav>
+        <button class="mobile-toggle btn" aria-label="menu">☰</button>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#booking">Book a Meeting</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="cta" href="#booking">Book</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main id="home">
+      <div class="hero">
+        <div class="hero-card">
+          <h2>Building the future of digital experiences</h2>
+          <p>We design and develop modern web, mobile, and game experiences for startups and studios. Fast iterations, clear communication, and clean code.</p>
+
+          <div class="buttons">
+            <a class="btn btn-primary" href="#booking">Book a Meeting</a>
+            <a class="btn btn-ghost" href="#projects">See Projects</a>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi"><h3>10+</h3><p>Years combined experience</p></div>
+            <div class="kpi"><h3>500,000+</h3><p>Projects shipped</p></div>
+            <div class="kpi"><h3>100</h3><p>Active team members</p></div>
+          </div>
+        </div>
+
+        <div>
+          <!-- Quick contact card -->
+          <div class="hero-card">
+            <h3 style="margin-top:0">Quick Contact</h3>
+            <p style="color:var(--muted)">Prefer to chat? Pick a time below or drop an email.</p>
+            <p style="margin:12px 0"><strong>Email</strong><br><a href="mailto:pollittjet@gmail.com">pollittjet@gmail.com</a></p>
+            <p style="margin:12px 0"><strong>Mobile</strong><br>0410 439 979</p>
+            <p style="margin:12px 0"><strong>Phone</strong><br>(08) 6677 2265</p>
+            <p style="margin:12px 0"><strong>Location</strong><br>Perth / Western Australia</p>
+            <div style="margin-top:10px;display:flex;gap:8px">
+              <a class="btn btn-primary" href="#booking">Book a call</a>
+              <a class="btn btn-ghost" href="#contact">Message us</a>
+            </div>
+          </div>
+
+          <!-- small testimonial or short feature -->
+          <div style="margin-top:14px" class="hero-card">
+            <h4 style="margin-top:0">Why work with us</h4>
+            <p style="color:var(--muted)">We iterate quickly, keep communication clear, and ship production-ready code. We care about performance, security, and delightful UX.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <section id="projects" class="projects">
+        <h3 style="margin:6px 0 12px 0;color:var(--blue)">Selected Projects</h3>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb">Project A</div>
+            <h4>Interactive Product Site</h4>
+            <p>Fast-loading marketing site with CMS integration and analytics.</p>
+          </article>
+          <article class="card">
+            <div class="thumb">Project B</div>
+            <h4>Multiplayer Game UI</h4>
+            <p>Clean UI and performance-focused front-end for a Roblox experience.</p>
+          </article>
+          <article class="card">
+            <div class="thumb">Project C</div>
+            <h4>Admin Dashboard</h4>
+            <p>Custom dashboard with role-based access and data visualizations.</p>
+          </article>
+          <article class="card">
+            <div class="thumb">Project D</div>
+            <h4>Mobile App (PWA)</h4>
+            <p>Cross-platform progressive web app with push notifications.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Booking -->
+      <section id="booking" class="booking">
+        <h3 style="color:var(--blue);margin:18px 0 12px 0">Book a Meeting</h3>
+        <div class="booking-legend">
+          <div>
+            <strong>Schedule a 30-minute discovery call</strong>
+            <div style="color:var(--muted);font-size:14px">Choose a time that suits you — the calendar below is live.</div>
+          </div>
+          <div style="font-size:13px;color:var(--muted)">Can’t find a time? Email <a href="mailto:pollittjet@gmail.com">pollittjet@gmail.com</a></div>
+        </div>
+
+        <div class="frame-wrap">
+          <!-- Replace the src URL with your Google Calendar embed link (instructions below) -->
+        <iframe 
+  src="https://calendar.app.google/7LceQoQbVmCxziBT9" 
+  style="border:0; width:100%; height:720px; border-radius:12px; box-shadow:0 8px 30px rgba(8,44,80,0.08);" 
+  allowfullscreen>
+</iframe>
+        </div>
+
+        <p style="margin-top:10px;color:var(--muted);font-size:13px">Helpful: If your calendar is a scheduling page (e.g., Calendly or Google Appointment Scheduling), use the embed link from that service. If using Google "public calendar" embed, make sure the calendar sharing settings allow embedding.</p>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" style="margin-top:34px">
+        <h3 style="color:var(--blue);margin:0 0 12px 0">Contact</h3>
+        <div class="grid" style="grid-template-columns:1fr 380px;align-items:start;gap:18px">
+          <div>
+            <div class="card">
+              <h4 style="margin-top:0">Get in touch</h4>
+              <p style="color:var(--muted)">Tell us a bit about your project and what you’re looking to build. We’ll get back within 48 hours.</p>
+
+              <form id="contact-form">
+                <div style="display:flex;gap:8px;margin-top:12px">
+                  <input required name="name" placeholder="Your name" style="flex:1;padding:10px;border-radius:8px;border:1px solid #e6eef9" />
+                  <input required name="email" type="email" placeholder="Email" style="width:200px;padding:10px;border-radius:8px;border:1px solid #e6eef9" />
+                </div>
+                <textarea required name="message" placeholder="Briefly describe your project" style="width:100%;height:120px;padding:12px;margin-top:12px;border-radius:8px;border:1px solid #e6eef9"></textarea>
+                <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+                  <button class="btn btn-primary" type="submit">Send Message</button>
+                  <div id="form-result" style="color:var(--muted);font-size:13px"></div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div>
+            <div class="card">
+              <h4 style="margin-top:0">Office</h4>
+              <p style="color:var(--muted)"><strong>Elevate Dev Studios</strong><br>Remote / Australia<br>Email: <a href="mailto:hello@elevatedev.studio">hello@elevatedev.studio</a></p>
+
+              <h4 style="margin-top:12px">Social</h4>
+              <p style="color:var(--muted)"><a href="#">Twitter</a> · <a href="#">GitHub</a> · <a href="#">LinkedIn</a></p>
+
+              <h4 style="margin-top:12px">Tech stack</h4>
+              <p style="color:var(--muted)">React, Node, Firebase, Tailwind (optional), WebGL</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Elevate Dev Studios — All rights reserved.</div>
+      <div style="color:var(--muted);font-size:14px">Built with care · <a href="#" style="color:var(--blue);text-decoration:none">Privacy</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    const toggle = document.querySelector('.mobile-toggle');
+    const navList = document.querySelector('nav ul');
+    toggle?.addEventListener('click', ()=>{
+      navList.style.display = navList.style.display === 'flex' ? 'none' : 'flex';
+      navList.style.flexDirection = 'column';
+      navList.style.gap = '10px';
+      navList.style.background = 'white';
+      navList.style.position = 'absolute';
+      navList.style.right = '18px';
+      navList.style.top = '74px';
+      navList.style.padding = '12px';
+      navList.style.borderRadius = '12px';
+      navList.style.boxShadow = '0 8px 30px rgba(8,44,80,0.06)';
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    });
+
+    // Contact form simple handler (sends as mailto fallback)
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = encodeURIComponent(form.name.value.trim());
+      const email = encodeURIComponent(form.email.value.trim());
+      const message = encodeURIComponent(form.message.value.trim());
+      const subject = encodeURIComponent('Website enquiry from ' + form.name.value);
+      const body = encodeURIComponent('Name: '+decodeURIComponent(name)+'\nEmail: '+decodeURIComponent(email)+'\n\nMessage:\n'+decodeURIComponent(message));
+
+      // open mail client as fallback
+      window.location.href = `mailto:pollittjet@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('form-result').textContent = 'Opening email client...';
+    });
+
+    // Helpful note in console
+    console.log('Elevate Dev Studios site loaded — replace the iframe src (#gcal-embed) with your Google Calendar scheduling/embed link.');
+  </script>
+</body>
+</html>
